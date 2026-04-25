@@ -4,10 +4,9 @@ import config from '../config/config.js';
 
 class Box extends Base {
 
-  static BIRDS_COLLISION_DAMAGE = 0.5;
-  static BOX_COLLISION_DAMAGE = 0.002;
-  static WALLS_COLLISION_DAMAGE = 0.2;
-
+  static BIRDS_COLLISION_DAMAGE  = 15;    
+  static BOX_COLLISION_DAMAGE    = 0.8;   
+  static WALLS_COLLISION_DAMAGE  = 1.5;   
   constructor({ x, y, w, h, img, color = [0, 0, 0], life = 300, mass = 100, world, options = {} } = {}) {
     super({ life });
     this.body = Matter.Bodies.rectangle(
